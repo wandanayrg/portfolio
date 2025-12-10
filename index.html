@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Wandana Gunasekara</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    
+    <!-- Header with Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <span class="logo-text">Wandana<span class="logo-highlight">yrg</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link"><i class="fas fa-user-graduate"></i> About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link"><i class="fas fa-code"></i> Skills</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link"><i class="fas fa-project-diagram"></i> Services</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-content">
+            <div class="home-text animate__animated animate__fadeInLeft">
+                <h4 class="home-subtitle">Hello World! I'm</h4>
+                <h1 class="home-title"><span class="typed-text" id="typed-text"></span><span class="cursor">|</span></h1>
+                <h6 class="home-role">First Year <span class="role-highlight">Computer Engineering</span> Student</h6>
+                <p class="home-description">Passionate about coding, electronics, and creating innovative solutions. Currently exploring the fascinating world of computer hardware and software integration.</p>
+                <div class="home-buttons">
+                    <a href="#services" class="btn-primary"><i class="fas fa-rocket"></i> View Services</a>
+                    <a href="#contact" class="btn-secondary"><i class="fas fa-paper-plane"></i> Contact Me</a>
+                </div>
+                <div class="home-stats">
+                    <div class="stat">
+                        <h3 class="stat-number">100+</h3>
+                        <p class="stat-label">Coding Hours</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="stat-number">3+</h3>
+                        <p class="stat-label">Services</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="stat-number">3</h3>
+                        <p class="stat-label">Languages</p>
+                    </div>
+                </div>
+            </div>
+            <div class="home-visual animate__animated animate__fadeInRight">
+                <div class="student-card">
+                    <div class="card-header">
+                        <div class="card-avatar">
+                            <div class="avatar-image">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="status-indicator"></div>
+                        </div>
+                        <div class="card-title">
+                            <h3>Computer Engineering</h3>
+                            <p>First Year</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-info">
+                            <div class="info-item">
+                                <i class="fas fa-university"></i>
+                                <span>General Sir John Kotelawala<br>Defense University</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Ratmalana, Sri Lanka</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>2025 – Present</span>
+                            </div>
+                        </div>
+                        <div class="card-skills">
+                            <span class="skill-tag">C Programming</span>
+                            <span class="skill-tag">Digital Logic</span>
+                            <span class="skill-tag">Web Dev</span>
+                            <span class="skill-tag">Arduino</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="progress-container">
+                            <p>Degree Progress</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 25%"></div>
+                            </div>
+                            <span class="progress-text">25%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="social-fixed">
+            <a href="https://github.com/wandanayrg" class="social-icon-large"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/wandanayrg/" class="social-icon-large"><i class="fab fa-linkedin"></i></a>
+            <a href="https://web.facebook.com/wandanayrg" class="social-icon-large"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/wandanayrg/" class="social-icon-large"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-header">
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        </div>
+        <div class="about-content">
+            <div class="about-image">
+                <div class="image-container">
+                    <div class="image-wrapper">
+                        <!-- Profile Photo Frame -->
+                        <div class="profile-frame">
+                            <!-- Profile Photo -->
+                            <div class="profile-photo">
+                                <!-- Replace with your actual photo URL or path -->
+                                <img src="profile-photo.png" alt="Wandana Gunasekara">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h3 class="about-title">Coding My Way Through Engineering</h3>
+                <p class="about-description">As a first-year computer engineering student, I'm fascinated by the intersection of hardware and software. I enjoy solving problems through code and building projects that bring ideas to life.</p>
+                
+                <div class="about-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="education">Education</button>
+                        <button class="tab-btn" data-tab="interests">Interests</button>
+                        <button class="tab-btn" data-tab="goals">Goals</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="education">
+                            <div class="education-item">
+                                <div class="edu-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="edu-details">
+                                    <h4>BSc. (Hons) in Computer Engineering</h4>
+                                    <p class="edu-institution">General Sir John Kotelawala Defense University</p>
+                                    <p class="edu-duration">2025 - 2028 (Expected)</p>
+                                    <p class="edu-description">Currently learning fundamentals of programming, digital systems, and computer architecture.</p>
+                            
+                                    <div class="edu-courses">
+                                        <span class="course-tag">Programming Fundamentals</span>
+                                        <span class="course-tag">Digital Logic Design</span>
+                                        <span class="course-tag">Computer Architecture</span>
+                                        <span class="course-tag">Mathematics for Computing</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="interests">
+                            <div class="interests-grid">
+                                <div class="interest-item">
+                                    <i class="fas fa-robot"></i>
+                                    <h5>Embedded Systems</h5>
+                                    <p>Microcontrollers & IoT devices</p>
+                                </div>
+                                <div class="interest-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <h5>Cyber Security</h5>
+                                    <p>Network security & Ethical hacking</p>
+                                </div>
+                                <div class="interest-item">
+                                    <i class="fas fa-brain"></i>
+                                    <h5>AI & Machine Learning</h5>
+                                    <p>Pattern recognition & Algorithms</p>
+                                </div>
+                                <div class="interest-item">
+                                    <i class="fas fa-gamepad"></i>
+                                    <h5>Game Development</h5>
+                                    <p>3D graphics & Physics engines</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="goals">
+                            <ul class="goals-list">
+                                <li><i class="fas fa-check-circle"></i> Master C/C++ and Python programming languages</li>
+                                <li><i class="fas fa-check-circle"></i> Complete microcontroller-based projects</li>
+                                <li><i class="fas fa-check-circle"></i> Develop a full-stack web application</li>
+                                <li><i class="fas fa-check-circle"></i> Participate in coding competitions</li>
+                                <li><i class="fas fa-check-circle"></i> Contribute to open-source projects</li>
+                                <li><i class="fas fa-check-circle"></i> Secure internship in tech industry</li>
+                                <li><i class="fas fa-check-circle"></i> Build a professional portfolio website</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-header">
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            <p class="section-subtitle">Tools and technologies I'm learning</p>
+        </div>
+        <div class="skills-content">
+            <div class="skills-categories">
+                <div class="category active" data-category="programming">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h5>Programming</h5>
+                </div>
+                <div class="category" data-category="web">
+                    <div class="category-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h5>Web Dev</h5>
+                </div>
+                <div class="category" data-category="tools">
+                    <div class="category-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h5>Tools</h5>
+                </div>
+                <div class="category" data-category="hardware">
+                    <div class="category-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h5>Hardware</h5>
+                </div>
+            </div>
+            
+            <div class="skills-display">
+                <div class="skills-grid active" id="programming">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fab fa-cuttlefish"></i>
+                            <h4>C Programming</h4>
+                        </div>
+                        <p>Learning fundamentals, pointers, data structures, and algorithms.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fab fa-python"></i>
+                            <h4>Python</h4>
+                        </div>
+                        <p>Basics, automation scripts, and introductory data science.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-cube"></i>
+                            <h4>C++</h4>
+                        </div>
+                        <p>Object-oriented programming concepts and basic syntax.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-grid" id="web">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fab fa-html5"></i>
+                            <h4>HTML5</h4>
+                        </div>
+                        <p>Semantic markup, forms, tables, and accessibility features.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Advanced</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fab fa-css3-alt"></i>
+                            <h4>CSS3</h4>
+                        </div>
+                        <p>Flexbox, Grid, animations, responsive design, and CSS variables.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fab fa-js"></i>
+                            <h4>JavaScript</h4>
+                        </div>
+                        <p>DOM manipulation, events, APIs, and basic ES6 features.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-grid" id="tools">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fab fa-git-alt"></i>
+                            <h4>Git & GitHub</h4>
+                        </div>
+                        <p>Version control basics, branching, merging, and collaboration.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Beginner</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-terminal"></i>
+                            <h4>Command Line</h4>
+                        </div>
+                        <p>Basic Linux commands, file navigation, and script execution.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Novice</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-drafting-compass"></i>
+                            <h4>Figma</h4>
+                        </div>
+                        <p>UI/UX design basics, prototyping, and wireframing.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Novice</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-grid" id="hardware">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-microchip"></i>
+                            <h4>Arduino</h4>
+                        </div>
+                        <p>Basic circuits, sensors, actuators, and simple robotics.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-project-diagram"></i>
+                            <h4>Digital Logic</h4>
+                        </div>
+                        <p>Logic gates, Boolean algebra, and basic circuit design.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Intermediate</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-plug"></i>
+                            <h4>Circuit Basics</h4>
+                        </div>
+                        <p>Ohm's law, components identification, and breadboarding.</p>
+                        <div class="skill-level">
+                            <div class="level-dots">
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot active"></span>
+                                <span class="dot"></span>
+                                <span class="dot"></span>
+                            </div>
+                            <span class="level-text">Intermediate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="skill-visual">
+            <div class="rotating-gear">
+                <i class="fas fa-cog"></i>
+            </div>
+            <div class="circuit-animation">
+                <div class="circuit-path"></div>
+                <div class="electron"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <h2 class="section-title">My <span class="highlight">Services</span></h2>
+        </div>
+        <div class="services-content">
+            <div class="services-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-tag">Web Dev</div>
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Simple Website Building</h3>
+                        <p class="project-description">I create clean and good-looking basic websites for you, perfect for a personal page or a small project.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-tag">C Program</div>
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">C/C++ Programming</h3>
+                        <p class="project-description">I can build simple programs and solve problems using the C and C++ languages, which are the foundation of computer engineering.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C</span>
+                            <span class="tech-tag">Algorithms</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-tag">Hardware</div>
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Arduino Projects</h3>
+                        <p class="project-description">I can make small electronics projects with lights, sensors, and motors, controlled by a simple microcontroller.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Arduino</span>
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">Electronics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <p class="section-subtitle">Let's connect and collaborate</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3 class="contact-title">Ready to Code Something Awesome?</h3>
+                <p class="contact-description">I'm always open to discussing programming, engineering projects, or potential collaborations. Feel free to reach out!</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>wandanayrg@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Mobile</h4>
+                            <p>+94 763 666 252</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-social">
+                    <h4>Connect with me</h4>
+                    <div class="social-icons">
+                        <a href="https://github.com/wandanayrg" class="social-icon-large"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/wandanayrg/" class="social-icon-large"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://web.facebook.com/wandanayrg" class="social-icon-large"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/wandanayrg/" class="social-icon-large"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+                        <input type="text" id="subject" placeholder="What is this regarding?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-comment-dots"></i> Message</label>
+                        <textarea id="message" placeholder="Hey, I'd like to talk about..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <span class="logo-text">Wandana<span class="logo-highlight">yrg</span></span>
+            </div>
+            <p class="footer-motto">Building the future, one line of code at a time.</p>
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+                      
+            <div class="footer-copyright">
+                <p>©2025 Wandanayrg. Built with passion</p>
+                <p class="footer-note">This website is continuously updated as I learn new things!</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
